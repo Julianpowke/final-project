@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Pengelompokan Nilai</h2>
+
+    <label for="nilai">Masukan Nilai</label>
+    <input type="number" id="nilai" placeholder="Masukan Nilai">
+    <button onclick="cekNilai()">Cek Nilai</button>
+
+    <p id="hasil"></p>
+
+    <script>
+        function cekNilai() {
+            var nilai = document.getElementById("nilai").value;
+            var hasil = "";
+
+            if (nilai >= 93) {
+                hasil = "Maka nilai kamu termasuk Sempurna/A+.";
+            } else if (nilai >= 85) {
+                hasil = "Maka nilai kamu termasuk Bagus/B+.";
+            } else if (nilai >= 78) {
+                hasil = "Maka nilai kamu termasuk Lumayan/C+.";
+            } else if (nilai >= 55) {
+                hasil = "Maka nilai kamu termasuk buruk/E.";
+            } else if (nilai >= 0) {
+                hasil = "Maka nilai kamu termasuk sangat buruk/E-";
+            } else {
+                hasil = "Maka nilai kamu termasuk lumayan/C+.";
+            }
+
+            document.getElementById("hasil").innerHTML = hasil;
+
+            
+        }
+        
+    </script>
+</body>
+</html>

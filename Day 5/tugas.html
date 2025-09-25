@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>switch</title>
+</head>
+<body>
+   <h2>Pilih Bulan berdasarkan nomor</h2>
+
+   <!-- form input untuk nomor Bulan -->
+   <label for="Bulan">Masukkan nomor Bulan (1-12):</label>
+   <input type="number" id="Bulan" placeholder="Masukkan nomor Bulan"/>
+    <button onclick="cekBulan()">Cek Bulan</button>
+
+    <!-- tempat menampilkan hasil -->
+    <p id="hasil Bulan"></p>
+    <script>
+
+        // fungsi untuk mengecek hari berdasarkan  nomor yang dimasukkan
+        function cekBulan() {
+            // mengambil nilai dari input
+            var nomorBulan = parseInt(document.getElementById("Bulan").value);
+            var hasil = "";
+
+            // menggunakan struktur switch untuk menentukan hari
+            switch (nomorBulan) {
+                case 1:
+                    hasil = "Bulan ini adalah Januari.";
+                    break;
+                case 2:
+                    hasil = "Bulan ini adalah Februari.";
+                    break;
+                case 3:
+                    hasil = "Bulan ini adalah Maret.";
+                    break;
+                case 4:
+                    hasil = "Bulan ini adalah April.";
+                    break;
+                case 5:
+                    hasil = "Bulan ini adalah Mei.";
+                    break;
+                case 6:
+                    hasil = "Bulan ini adalah Juni.";
+                    break;
+                case 7:
+                    hasil = "Bulan ini adalah Juli.";
+                    break;
+                case 8:
+                    hasil = "Bulan ini adalah Agustus.";
+                    break;
+                case 9:
+                    hasil = "Bulan ini adalah September.";
+                    break;
+                case 10:
+                    hasil = "Bulan ini adalah Oktober.";
+                    break;
+                case 11:
+                    hasil = "Bulan ini adalah November.";
+                    break;
+                case 12:
+                    hasil = "Bulan ini adalah Desember.";
+                    break;
+                    
+                default:
+                    hasil = "Nomor Bulan tidak valid. Masukkan angka nomor 1 sampai 12.";    
+            }
+            
+            // menampilkan hasil di elemen dengan id 'hasilHari'
+            document.getElementById("hasil Bulan").innerHTML = hasil;
+        }
+    </script>
+</body>
+</html>

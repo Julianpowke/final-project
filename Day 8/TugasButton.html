@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Button</title>
+</head>
+<body>
+    <h2>Contoh Button</h2>
+
+    <button onclick="sayHello()">Klik untuk Salam</button>
+
+    <button onclick="changeRandomColor()">Ganti Warna</button>
+
+     <button onclick="changeText()">Ganti Teks</button>
+
+
+    <div id="box" style="width:150px; height:150px; background-color:lightblue; 
+  margin-top:20px; display:flex; align-items:center; justify-content:center;">
+     I LOVE YOU ❤ 
+  </div>
+
+    <script>
+        function sayHello () {
+            alert("YOOO! ☺");
+        }
+       
+       function changeRandomColor() {
+      // Buat array warna
+      let colors = ["red", "blue", "green", "yellow", "purple", "orange", "pink", "lightgreen"];
+      
+      // Pilih warna random
+      let randomColor = colors[Math.floor(Math.random() * colors.length)];
+      
+      // Ubah warna background kotak
+      let box = document.getElementById("box");
+      box.style.backgroundColor = randomColor;
+    }
+
+    function changeText() {
+      let box = document.getElementById("box");
+      box.textContent = "ailopyu!";
+    }
+    </script>
+</body>
+</html>
